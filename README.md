@@ -10,6 +10,21 @@ ready-made transaction links, as with every Gno realm.
 > Status: work in progress for the Gnome Tavern hackathon. Testnet only,
 > mock tokens only, not audited. See `docs/` for the engineering notes.
 
+## Try it in 2 minutes
+
+Live on the Onyx testnet (chain `onyx-1`). You need the [Adena wallet](https://adena.app) with a little testnet GNOT from the [faucet](https://faucet.gno.land).
+
+1. Open the first basket: https://onyx.testnets.gno.land/r/g1l0l20c08prslvewmhqe6ngmyvdndu37e6akkp6/baskets:1
+2. Use the page's ready-made `faucet` links to get mock stock tokens (mAAPL, mMSFT, ...), then the `approve` links to let the vault pull them.
+3. Click **Deposit** to put in one whole share's mix of the seven tokens and receive STORY shares.
+4. Click **Redeem** to burn shares and get the exact tokens back. The Holdings table, Trend and Activity update on the same page.
+
+Prefer the command line? See [DEMO.md](DEMO.md) for the five-act walkthrough.
+
+## Credits
+
+Built on the GRC20 token packages from the Gno standard library. Developed with AI coding assistance; the code was reviewed, and covered by 90 tests (`gno test ./...`).
+
 ## Layout
 
 | Path | What it is |
